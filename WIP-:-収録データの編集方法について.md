@@ -4,6 +4,7 @@
 
 ### 利用するツール
 
+- [Zencast](https://www.zencast.fm/)
 - GarageBand
 - [audacity](https://www.audacityteam.org/)
 
