@@ -10,7 +10,7 @@
 - [audacity](https://www.audacityteam.org/)
   - 収録データの編集用ツール。Zencastで収録したmp3データを編集する。
   - 主にノイズの除去や音量の調整、不要な音声のミュートなどに利用。個別のmp3をMergeして単一のmp3として書き出す。
-- GarageBand
+- [GarageBand](https://apps.apple.com/jp/app/garageband/id682658836?ls=1&mt=12)
   - audacityで書き出したmp3とPoscast用のSEを組み合わせる用。
   - フェードイン・フェードアウトを付け加えたりの調整などを行う。
 - [Anchor.fm](https://anchor.fm/)
